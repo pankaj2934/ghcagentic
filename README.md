@@ -20,6 +20,7 @@ see exactly which file does what.
 | 08 | [`steps/08-handoffs`](steps/08-handoffs) | **Handoffs** (a button passes the chat to another agent) | `Say hello to Carlos` → *Make a greeting card* | `cards/carlos.md` |
 | 09 | [`steps/09-evals`](steps/09-evals) | **Evals**: tool tests, output + trace checks, LLM-as-judge | `python evals/grade.py example`, `/judge baseline` | a pass/fail report per case |
 | 10 | [`steps/10-multi-agent`](steps/10-multi-agent) | **Multi-agent**: an orchestrator runs Hello, then passes its output to Card Writer | `Welcome Priya to the team` (Welcome Host agent) | greeting + `cards/priya.md`, made by two subagents |
+| 11 | [`steps/11-cve-tracker`](steps/11-cve-tracker) | **Real-world agent**: syncs the monthly CVE export with Jira sub-tasks (create, flag closable, handle CVEs that come back) | `/cve-sync sample/cve_export_2026-12.xlsx SEC-200` (CVE Tracker agent) | a plan table, then, after you say yes, sub-tasks in Jira (or the pretend Jira) |
 
 ## How to use this repo
 

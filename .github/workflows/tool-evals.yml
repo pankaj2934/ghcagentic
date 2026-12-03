@@ -24,6 +24,9 @@ jobs:
       - name: Run tool evals (step 10, multi-agent)
         working-directory: steps/10-multi-agent
         run: python evals/test_tools.py
+      - name: Run tests (step 11, CVE tracker)
+        working-directory: steps/11-cve-tracker
+        run: python tests/test_cve_sync.py
       - name: Grade the example run (expected to show one known failure)
         working-directory: steps/09-evals
         run: python evals/grade.py example || echo "The example run has a failure on purpose"
