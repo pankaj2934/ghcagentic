@@ -17,4 +17,4 @@ before it.
 | [`08-handoffs`](08-handoffs) | Handoffs | a button that passes the chat to the Card Writer agent |
 | [`09-evals`](09-evals) | Evals | tool tests, reply + trace checks, LLM-as-judge |
 | [`10-multi-agent`](10-multi-agent) | Multi-agent | an orchestrator that runs Hello, then passes its output to Card Writer |
-| [`11-cve-tracker`](11-cve-tracker) | Real-world agent | monthly CVE export → Jira sub-tasks under the master ticket, with plan → approve → apply |
+| [`11-cve-tracker`](11-cve-tracker) | Real-world agent | monthly CVE export → Jira sub-tasks, Red Hat analysis with plain-English verdict rules, Confluence page; plan → approve → apply |
