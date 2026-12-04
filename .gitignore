@@ -1,0 +1,4 @@
+# Never commit secrets: each step that needs them has a .env.example to copy to .env
+.env
+.env.*
+!.env.example
