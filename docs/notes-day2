@@ -1,0 +1,13 @@
+Notes :
+
+GPU/LLM slides :
+QWEN huggingface link : https://huggingface.co/Qwen/Qwen3-8B/tree/main
+QWEN3 Vocab : https://huggingface.co/Qwen/Qwen3-8B/raw/main/vocab.json
+Open AI tokenizer: https://platform.openai.com/tokenizer
+jq play : https://play.jqlang.org/  : source http get : https://huggingface.co/Qwen/Qwen3-8B/raw/main/vocab.json
+  Queries : 
+  - show everything "."
+  - with_entries(select(.key | test("^(open|shift)"; "i"))) 
+  - with_entries(select(.key |ascii_downcase | startswith("pass")))
+
+
